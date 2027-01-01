@@ -39,6 +39,7 @@ Python 3.10 or later. NumPy alone suffices for numerical verification; Matplotli
 ~~~text
 python -m pip install -r requirements.txt
 python code/verify.py
+python code/build.py --check
 ~~~
 
 Run these commands from this edition's root. The first verification command overwrites only reports/verification.json. It runs:
