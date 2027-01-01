@@ -71,4 +71,4 @@ L'édition anglaise traduit tous les paragraphes, annexes, tableaux, légendes, 
 
 Les algorithmes historiques, tolérances, graines et construction de source sont conservés. Le regroupement, la documentation, les légendes et les sorties ont été adaptés. Les six ensembles sont exécutés dans les deux éditions et comparés. La distribution ne contient ni identifiants secrets, ni chemins propres à la machine, ni dépendance aux anciens brouillons.
 
-Rédaction, traduction et vérifications assistées par IA, soumises à la relecture de l'auteur. Aucune nouvelle licence n'est attribuée par cette mise en dossier.
+Rédaction, traduction et vérifications assistées par IA, soumises à la relecture de l'auteur.
