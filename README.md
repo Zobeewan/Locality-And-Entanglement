@@ -1,6 +1,19 @@
-# Locality and entanglement
+# Locality and Entanglement: Pair Coherence and Invariance of Established Fields
 
-Christian Revoire. Independent, unpublished research. [![DOI](https://zenodo.org/badge/github/1511734374.svg)](https://doi.org/10.5281/zenodo.25867891)
+**Christian Revoire** · Independent Research (v8.3)  
+[![DOI](https://zenodo.org/badge/github/1511734374.svg)](https://doi.org/10.5281/zenodo.25867891) · [ORCID]([https://orcid.org](https://orcid.org/0009-0004-8424-9053))
+
+> **Read the manuscript:** [PDF](Locality%20and%20entanglement.pdf) · [Markdown](paper.md) · [Dynamical & Relativistic Notes](NOTES.md) · [Version française](French/)
+
+## Overview
+
+Can classical fields remain strictly invariant under distant measurement settings while reproducing quantum entanglement statistics? This repository contains the theoretical manuscript, mathematical derivations, and reproducible verification suites exploring that question.
+
+* **Core thesis:** Physical field locality—defined realization-by-realization as the invariance of local fields under changes in distant settings—is mathematically compatible with non-factorizable joint readout probabilities (\(P = T_C\)) that reach the Tsirelson bound (\(S = 2\sqrt{2}\)).
+* **Clarifying Bell's framework:** The model separates field dynamics, the joint projection/readout law, and Bayesian conditioning without claiming a refutation of Bell's theorem.
+* **Extensions & falsifiability:** Covers partial phase relaxation, Werner isotropization, local depolarizing noise, \(N\)-qubit pure states (GHZ, W), and distinct predictions in circular vs. linear polarization bases.
+
+Christian Revoire. Independent, unpublished research. 
 
 ## Files and scope
 
@@ -26,7 +39,6 @@ Python 3.10 or later. NumPy alone suffices for numerical verification; Matplotli
 ~~~text
 python -m pip install -r requirements.txt
 python code/verify.py
-python code/build.py --check
 ~~~
 
 Run these commands from this edition's root. The first verification command overwrites only reports/verification.json. It runs:
