@@ -9,7 +9,7 @@
 
 Can classical fields remain strictly invariant under distant measurement settings while reproducing quantum entanglement statistics? This repository contains the theoretical manuscript, mathematical derivations, and reproducible verification suites exploring that question.
 
-* **Core thesis:** Physical field locality—defined realization-by-realization as the invariance of local fields under changes in distant settings—is mathematically compatible with non-factorizable joint readout probabilities (\(P = T_C\)) that reach the Tsirelson bound (\(S = 2\sqrt{2}\)).
+* **Core thesis:** Physical field locality is defined realization-by-realization as the invariance of local fields under changes in distant settings—is mathematically compatible with non-factorizable joint readout probabilities (\(P = T_C\)) that reach the Tsirelson bound (\(S = 2\sqrt{2}\)).
 * **Clarifying Bell's framework:** The model separates field dynamics, the joint projection/readout law, and Bayesian conditioning without claiming a refutation of Bell's theorem.
 * **Extensions & falsifiability:** Covers partial phase relaxation, Werner isotropization, local depolarizing noise, \(N\)-qubit pure states (GHZ, W), and distinct predictions in circular vs. linear polarization bases.
 
