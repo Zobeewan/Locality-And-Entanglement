@@ -1,7 +1,7 @@
 # Locality and Entanglement: Pair Coherence and Invariance of Established Fields
 
 **Christian Revoire** · Independent Research (v8.3)  
-[![DOI](https://zenodo.org/badge/github/1511734374.svg)](https://doi.org/10.5281/zenodo.25867891) · [![ORCID](https://orcid.org](https://orcid.org/0009-0004-8424-9053))
+[![DOI](https://zenodo.org/badge/github/1511734374.svg)](https://doi.org/10.5281/zenodo.25867891) · [ORCID](https://orcid.org/0009-0004-8424-9053)
 
 > **Read the manuscript:** [PDF](Locality%20and%20entanglement.pdf) · [Markdown](paper.md) · [Dynamical & Relativistic Notes](NOTES.md) · [Version française](French/)
 
