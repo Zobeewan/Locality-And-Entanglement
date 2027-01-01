@@ -1,6 +1,6 @@
 # Locality and entanglement — review package, v8.3
 
-Christian Revoire. Independent, unpublished research. Distribution prepared 1 January 2027 from the author's latest French v8.3; the manuscript's revision date remains 31 December 2026.
+Christian Revoire. Independent, unpublished research. Distribution prepared 1 January 2027 from the author's latest French v8.3; the manuscript's revision date remains 31 December 2026. [![DOI](https://zenodo.org/badge/github/1511734374.svg)](https://doi.org/10.5281/zenodo.25867891)
 
 Start with [the paper](paper.pdf), its editable [Markdown source](paper.md), and the [supplementary scientific notes](NOTES.md). This edition is autonomous: copy this folder alone to share it or place it in a Git repository. The archive contains calculations and simulations, not experimental data.
 
