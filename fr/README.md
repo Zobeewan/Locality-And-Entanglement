@@ -1,4 +1,4 @@
-# Localité et intrication — dossier de review, v8.3
+# Localité et intrication - dossier de review, v8.3
 
 Christian Revoire. Recherche indépendante, non publiée. Diffusion préparée le 1er janvier 2027 depuis la dernière v8.3 retouchée par l'auteur ; la date de révision du manuscrit reste le 31 décembre 2026.
 
