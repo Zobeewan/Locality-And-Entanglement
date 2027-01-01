@@ -1,2 +1,2 @@
 # Locality-And-Entanglement
-Locality And Entanglement : Form Pair coherence and invariance of established fields
+Locality And Entanglement : Pair coherence and invariance of established fields
