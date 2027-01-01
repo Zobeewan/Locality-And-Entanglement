@@ -9,7 +9,7 @@
 
 Les champs classiques peuvent-ils demeurer strictement invariants face à des configurations de mesure distantes, tout en reproduisant les statistiques de l’intrication quantique ? Ce dépôt contient le manuscrit théorique, les développements mathématiques ainsi que des outils de vérification reproductibles permettant d’explorer cette question.
 
-* **Thèse centrale :** La localité des champs physiques est définie, pour chaque réalisation, comme l’invariance des champs locaux face à des changements de configurations distantes, est mathématiquement compatible avec des probabilités de mesure conjointe non factorisables (\(P = T_C\)) qui atteignent la borne de Tsirelson (\(S = 2\sqrt{2}\)).
+* **Thèse centrale :** La localité des champs physiques est définie, pour chaque réalisation, comme l’invariance des champs locaux face à des changements de configurations distantes, est mathématiquement compatible avec des probabilités de mesure conjointe non factorisables \(P = T_C\) qui atteignent la borne de Tsirelson \(S = 2\sqrt{2}\).
 * **Clarification du cadre théorique de Bell :** Le modèle distingue la dynamique des champs, la loi conjointe de projection/lecture et le conditionnement bayésien, sans pour autant prétendre réfuter le théorème de Bell.
 * **Extensions et falsifiabilité :** Couvre la relaxation de phase partielle, l'isotropisation de Werner, le bruit dépolarisant local, les états purs à \(N\)-qubit (GHZ, W), ainsi que les prédictions distinctes selon que l'on utilise des bases de polarisation circulaire ou linéaire.
 
