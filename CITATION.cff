@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: Bell - v50.1
+message: Locality and Entanglement
+type: software
+authors:
+  - orcid: 'https://orcid.org/0009-0004-8424-9053'
+    email: revoire.christian@gmail.com
+    name-particle: Christian
+    family-names: Revoire
+    given-names: Christian
+    affiliation: Independent
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25867892
+repository-code: 'https://github.com/Zobeewan/Locality-And-Entanglement'
+abstract: Entanglement and Ontological Locality
+keywords:
+  - Locality
+  - Entanglement
+  - Bell's inequalities
+  - Bell
+license: MIT
+date-released: '2027-01-01'
