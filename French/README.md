@@ -1,8 +1,6 @@
-# Localité et intrication - dossier de review, v8.3
+# Localité et intrication
 
-Christian Revoire. Recherche indépendante, non publiée. Diffusion préparée le 1er janvier 2027 depuis la dernière v8.3 retouchée par l'auteur ; la date de révision du manuscrit reste le 31 décembre 2026. [![DOI](https://zenodo.org/badge/github/1511734374.svg)](https://doi.org/10.5281/zenodo.25867891)
-
-Commencer par [le papier](paper.pdf), sa [source Markdown](paper.md) et les [compléments scientifiques](NOTES.md). Cette édition est autonome : ce dossier seul peut être partagé ou placé dans un dépôt Git. Il contient des calculs et simulations, pas des données expérimentales.
+Christian Revoire. Recherche indépendante, non publiée. [![DOI](https://zenodo.org/badge/github/1511734374.svg)](https://doi.org/10.5281/zenodo.25867891)
 
 ## Fichiers et périmètre
 
@@ -18,8 +16,6 @@ Commencer par [le papier](paper.pdf), sa [source Markdown](paper.md) et les [com
 | reports/verification.json | Résultats numériques reproductibles |
 | references.bib | Métadonnées bibliographiques |
 | requirements.txt | Dépendances Python |
-
-La structure compacte remplace les anciens chemins des modules dans le papier par leurs équivalents actuels. Les noms d'archives éditoriales cités en annexe I documentent les versions antérieures ; ces archives ne sont pas nécessaires à l'exécution et ne sont pas incluses. Les numéros de sections conservés dans les commentaires historiques du simulateur renvoient à l'ancien papier. Les équations scientifiques et leur numérotation sont conservées.
 
 ## Installer et vérifier
 
