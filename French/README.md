@@ -35,6 +35,7 @@ Python 3.10 ou plus récent. NumPy suffit aux vérifications numériques ; Matpl
 ~~~text
 python -m pip install -r requirements.txt
 python code/verify.py
+python code/build.py --check
 ~~~
 
 Exécuter depuis la racine de cette édition. La vérification réécrit uniquement reports/verification.json. Elle lance :
