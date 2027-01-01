@@ -1,6 +1,6 @@
 # Localité et intrication - dossier de review, v8.3
 
-Christian Revoire. Recherche indépendante, non publiée. Diffusion préparée le 1er janvier 2027 depuis la dernière v8.3 retouchée par l'auteur ; la date de révision du manuscrit reste le 31 décembre 2026.
+Christian Revoire. Recherche indépendante, non publiée. Diffusion préparée le 1er janvier 2027 depuis la dernière v8.3 retouchée par l'auteur ; la date de révision du manuscrit reste le 31 décembre 2026. [![DOI](https://zenodo.org/badge/github/1511734374.svg)](https://doi.org/10.5281/zenodo.25867891)
 
 Commencer par [le papier](paper.pdf), sa [source Markdown](paper.md) et les [compléments scientifiques](NOTES.md). Cette édition est autonome : ce dossier seul peut être partagé ou placé dans un dépôt Git. Il contient des calculs et simulations, pas des données expérimentales.
 
