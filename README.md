@@ -73,4 +73,4 @@ Established fields means the same prepared realization is held fixed; it does no
 
 The historical algorithms, tolerances, seeds and source construction are retained. The wrapper layout, documentation, display labels and output routing have changed. The six suites are run in both language editions and compared. The distribution contains no credentials, machine-specific runtime paths or dependency on the author's older drafts.
 
-Writing, translation and verification were AI-assisted and remain subject to author review. No new license is assigned by packaging this work.
+Writing, translation and verification were AI-assisted and remain subject to author review.
